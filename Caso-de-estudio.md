@@ -18,4 +18,4 @@ Estas etapas están divididas en 2 principales partes: Las que afectan al compon
 * ngAfterContentChecked: Se llama posterior a la detección de todos los eventos de cambios en un componente.
 * ngAfterViewInit: evento que se ejecuta una vez realizado el render completo del componente.
 * ngOnDestroy: Metodo que se ejecuta antes de la destrucción total del componente.
-<img width="583" alt="image" src="https://github.com/asdadas22/PokemonGameCard/assets/72568695/2ccdedf4-0334-40b9-a48f-3cccd05cc2fd">
+<img width="300" alt="image" src="https://github.com/asdadas22/PokemonGameCard/assets/72568695/2ccdedf4-0334-40b9-a48f-3cccd05cc2fd">
